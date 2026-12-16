@@ -379,9 +379,9 @@ export const content = {
     cta: { label: 'Start a conversation', href: 'mailto:sheikhshahzaman001@gmail.com' },
     rows: [
       { label: 'Email', value: 'sheikhshahzaman001@gmail.com', href: 'mailto:sheikhshahzaman001@gmail.com' },
-      { label: 'Website', value: 'shahzaman.dev', href: 'https://shahzaman.dev/' },
+      { label: 'Website', value: 'shahzamanshafiq.github.io', href: 'https://shahzamanshafiq.github.io/' },
       { label: 'LinkedIn', value: 'shahzamandev', href: 'https://linkedin.com/in/shahzamandev' },
-      { label: 'GitHub', value: 'sheikhshahzaman', href: 'https://github.com/sheikhshahzaman' },
+      { label: 'GitHub', value: 'shahzamanshafiq', href: 'https://github.com/shahzamanshafiq' },
       { label: 'Résumé', value: 'Shahzaman_Shafiq_Resume.pdf', href: RESUME },
     ],
     footerBig: '100+ minds. One digital identity.',
