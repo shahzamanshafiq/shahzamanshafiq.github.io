@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Placeholder for your hero photo">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9d3c8"/><stop offset="1" stop-color="#cbc4b7"/></linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#181818"/></linearGradient>
+  </defs>
+  <ellipse cx="450" cy="250" rx="118" ry="96" fill="#3a332d"/>
+  <rect x="400" y="410" width="100" height="90" rx="30" fill="url(#skin)"/>
+  <ellipse cx="450" cy="335" rx="112" ry="138" fill="url(#skin)"/>
+  <path d="M338 300 C 340 210, 560 200, 562 300 C 540 250, 360 250, 338 300 Z" fill="#3a332d"/>
+  <path d="M160 1100 C 170 760, 290 540, 450 540 C 610 540, 730 760, 740 1100 Z" fill="url(#suit)"/>
+  <path d="M390 540 L450 700 L510 540 Z" fill="#f4f2ee"/>
+  <text x="450" y="900" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="24" letter-spacing="5" fill="#d0ccc4">YOUR PHOTO · HERO</text>
+</svg>
